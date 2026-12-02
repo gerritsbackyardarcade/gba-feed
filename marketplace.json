@@ -1,7 +1,28 @@
 {
- "updated": "2026-11-30T09:05:00-06:00",
+ "updated": "2026-12-02T08:48:23-06:00",
  "source": "https://www.facebook.com/marketplace/profile/1073356418/",
  "items": [
+  {
+   "id": "2077816756051058",
+   "title": "DC Comics Wonder Woman Action Figure",
+   "price": "$15",
+   "img": "img/2077816756051058.webp",
+   "url": "https://www.facebook.com/marketplace/item/2077816756051058/"
+  },
+  {
+   "id": "1670517461281186",
+   "title": "DC Super Hero Girls Wonder Woman Figure",
+   "price": "$16",
+   "img": "img/1670517461281186.webp",
+   "url": "https://www.facebook.com/marketplace/item/1670517461281186/"
+  },
+  {
+   "id": "2235042947428426",
+   "title": "Polo Ralph Lauren Striped 1967 Graphic Polo",
+   "price": "$26",
+   "img": "img/2235042947428426.webp",
+   "url": "https://www.facebook.com/marketplace/item/2235042947428426/"
+  },
   {
    "id": "1151787351047850",
    "title": "DC Comics Wonder Woman Plush",
@@ -106,6 +127,34 @@
    "price": "$16",
    "img": "img/2521079338427264.webp",
    "url": "https://www.facebook.com/marketplace/item/2521079338427264/"
+  },
+  {
+   "id": "1153849260527778",
+   "title": "Pokemon Eevee Plush",
+   "price": "$20",
+   "img": "img/1153849260527778.webp",
+   "url": "https://www.facebook.com/marketplace/item/1153849260527778/"
+  },
+  {
+   "id": "1834591740911163",
+   "title": "Tekken 2 (PlayStation)",
+   "price": "$20",
+   "img": "img/1834591740911163.webp",
+   "url": "https://www.facebook.com/marketplace/item/1834591740911163/"
+  },
+  {
+   "id": "3765197380294982",
+   "title": "The Princess Bride 20th Anniversary DVD",
+   "price": "$16",
+   "img": "img/3765197380294982.webp",
+   "url": "https://www.facebook.com/marketplace/item/3765197380294982/"
+  },
+  {
+   "id": "1455759010004348",
+   "title": "Vintage Roger Rabbit Benny the Cab Toy",
+   "price": "$10",
+   "img": "img/1455759010004348.webp",
+   "url": "https://www.facebook.com/marketplace/item/1455759010004348/"
   },
   {
    "id": "4669588776650719",
@@ -325,6 +374,13 @@
    "url": "https://www.facebook.com/marketplace/item/942560828926683/"
   },
   {
+   "id": "1108228565000650",
+   "title": "Star Trek TNG Hamilton Plate Collection (Set of 8)",
+   "price": "$120",
+   "img": "img/1108228565000650.webp",
+   "url": "https://www.facebook.com/marketplace/item/1108228565000650/"
+  },
+  {
    "id": "3598217857012118",
    "title": "Star Trek TNG Commander Riker Hamilton Plate",
    "price": "$22",
@@ -442,13 +498,6 @@
    "price": "$20",
    "img": "img/1407141361042705.webp",
    "url": "https://www.facebook.com/marketplace/item/1407141361042705/"
-  },
-  {
-   "id": "983337798111110",
-   "title": "A Tribe Called Quest Beats, Rhymes and Life Tee (XL)",
-   "price": "$25",
-   "img": "img/983337798111110.webp",
-   "url": "https://www.facebook.com/marketplace/item/983337798111110/"
   },
   {
    "id": "1650400846494070",
@@ -920,6 +969,13 @@
    "url": "https://www.facebook.com/marketplace/item/1270942225005978/"
   },
   {
+   "id": "1722414775632743",
+   "title": "Half-Life (PS2, Complete)",
+   "price": "$65",
+   "img": "img/1722414775632743.webp",
+   "url": "https://www.facebook.com/marketplace/item/1722414775632743/"
+  },
+  {
    "id": "1709575190353774",
    "title": "Final Fantasy X/X-2 HD Remaster (PS Vita)",
    "price": "$50",
@@ -983,13 +1039,6 @@
    "url": "https://www.facebook.com/marketplace/item/4484882038423161/"
   },
   {
-   "id": "1372679978154711",
-   "title": "LEGO Harry Potter: Years 1-4 (Wii, CIB)",
-   "price": "$12",
-   "img": "img/1372679978154711.webp",
-   "url": "https://www.facebook.com/marketplace/item/1372679978154711/"
-  },
-  {
    "id": "2079875576298711",
    "title": "Harry Potter Honeydukes Chocolate Frog Replica",
    "price": "$30",
@@ -1002,6 +1051,13 @@
    "price": "$18",
    "img": "img/1050914480804970.webp",
    "url": "https://www.facebook.com/marketplace/item/1050914480804970/"
+  },
+  {
+   "id": "1611627060637497",
+   "title": "Vintage 1985 He-Man Fright Zone Playset (MOTU)",
+   "price": "$40",
+   "img": "img/1611627060637497.webp",
+   "url": "https://www.facebook.com/marketplace/item/1611627060637497/"
   },
   {
    "id": "1035548368962149",
